@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Digital Poets Society — A quiet cave for unhurried words</title>
+<meta name="description" content="The Digital Poets Society is a quiet, people-first online sanctuary for writers, poets and thinkers. Share a poem, sit and listen, disappear and return without guilt — belonging without having to perform belonging.">
+<meta name="theme-color" content="#141514">
+<meta property="og:title" content="The Digital Poets Society">
+<meta property="og:description" content="A quiet cave for unhurried words. People first, trends second, always.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#sanctuary">Skip to the sanctuary</a>
+
+<!-- ══════════ Reusable sprite: leaves, vine sprigs, icons ══════════ -->
+<svg class="svg-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="leaf">
+      <path d="M0 0C9-16 28-18 42 0 28 18 9 16 0 0Z"/>
+      <path d="M5 0H34" fill="none" stroke="#0c100c" stroke-opacity=".5" stroke-width="1.3"/>
+    </g>
+    <g id="sprig">
+      <path d="M0 132C88 118 152 140 234 102 318 62 398 68 520 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      <use href="#leaf" transform="translate(58 128) rotate(-128) scale(.72)" fill="currentColor" fill-opacity=".82"/>
+      <use href="#leaf" transform="translate(84 121) rotate(-38) scale(.64)" fill="currentColor"/>
+      <use href="#leaf" transform="translate(128 131) rotate(-150) scale(.7)" fill="currentColor" fill-opacity=".72"/>
+      <use href="#leaf" transform="translate(160 123) rotate(-30) scale(.78)" fill="currentColor"/>
+      <use href="#leaf" transform="translate(206 108) rotate(-142) scale(.74)" fill="currentColor" fill-opacity=".86"/>
+      <use href="#leaf" transform="translate(238 97) rotate(-24) scale(.6)" fill="currentColor"/>
+      <use href="#leaf" transform="translate(288 82) rotate(-150) scale(.8)" fill="currentColor" fill-opacity=".78"/>
+      <use href="#leaf" transform="translate(320 69) rotate(-35) scale(.68)" fill="currentColor"/>
+      <use href="#leaf" transform="translate(362 62) rotate(-142) scale(.72)" fill="currentColor"/>
+      <use href="#leaf" transform="translate(398 56) rotate(-22) scale(.6)" fill="currentColor" fill-opacity=".8"/>
+      <use href="#leaf" transform="translate(444 43) rotate(-152) scale(.74)" fill="currentColor"/>
+      <use href="#leaf" transform="translate(474 32) rotate(-40) scale(.54)" fill="currentColor" fill-opacity=".85"/>
+      <use href="#leaf" transform="translate(508 13) rotate(-64) scale(.58)" fill="currentColor"/>
+    </g>
+
+    <symbol id="ic-quill" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M40 7C28 8 17 16 13 28l-4 12 12-4c12-4 20-15 19-29Z"/>
+        <path d="M11 37 31 17M19 29l-2-8M25 23l-2-7M27 21l7 1M21 27l7 1"/>
+      </g>
+    </symbol>
+    <symbol id="ic-circles" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="1.4">
+        <circle cx="24" cy="24" r="17"/>
+        <circle cx="24" cy="24" r="11" opacity=".75"/>
+        <circle cx="24" cy="24" r="5" opacity=".55"/>
+        <circle cx="24" cy="24" r="1.6" fill="currentColor" stroke="none"/>
+      </g>
+    </symbol>
+    <symbol id="ic-pages" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M13 7h16l7 7v25H13Z"/>
+        <path d="M29 7v7h7"/>
+        <path d="M19 22h11M19 27h11M19 32h7"/>
+      </g>
+    </symbol>
+    <symbol id="ic-folio" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10 15h24v24H10z" opacity=".45"/>
+        <path d="M14 11h24v24" opacity=".7"/>
+        <path d="M18 8h22v24H18z"/>
+        <path d="M23 15h12M23 20h12M23 25h7"/>
+      </g>
+    </symbol>
+    <symbol id="ic-arrow" viewBox="0 0 24 24">
+      <path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="ic-arch" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <path d="M7 41V21a17 17 0 0134 0v20"/>
+        <path d="M14 41V22a10 10 0 0120 0v19" opacity=".6"/>
+        <path d="M24 24v9" stroke="#C49A6C"/>
+        <circle cx="24" cy="20" r="1.5" fill="#C49A6C" stroke="none"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ══════════ Atmosphere: stone viewport frame, grain, candle progress ══════════ -->
+<div class="cave-frame" aria-hidden="true">
+  <span class="edge edge-top"></span>
+  <span class="edge edge-right"></span>
+  <span class="edge edge-bottom"></span>
+  <span class="edge edge-left"></span>
+  <svg class="corner corner-tl" viewBox="0 0 520 150" preserveAspectRatio="xMinYMin slice"><use href="#sprig"/></svg>
+  <svg class="corner corner-tr" viewBox="0 0 520 150" preserveAspectRatio="xMinYMin slice"><use href="#sprig"/></svg>
+  <svg class="corner corner-bl" viewBox="0 0 520 150" preserveAspectRatio="xMinYMin slice"><use href="#sprig"/></svg>
+  <svg class="corner corner-br" viewBox="0 0 520 150" preserveAspectRatio="xMinYMin slice"><use href="#sprig"/></svg>
+</div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<!-- ══════════ Header ══════════ -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="The Digital Poets Society — back to top">
+      <svg class="brand-mark" aria-hidden="true" focusable="false"><use href="#ic-arch"/></svg>
+      <span class="brand-name"><span class="hide-sm">The </span>Digital Poets Society</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav">
+      <span class="nav-toggle-label">Menu</span>
+      <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i></span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <a href="#sanctuary">The Sanctuary</a>
+      <a href="#spaces">The Spaces</a>
+      <a href="#founder">The Keepers</a>
+      <a class="nav-invite" href="#invitation">Invitation</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ══════════ 1 · Hero ══════════ -->
+<section class="hero" aria-labelledby="hero-title">
+  <svg class="cave-scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <defs>
+      <radialGradient id="g-halo" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#C49A6C" stop-opacity=".55"/>
+        <stop offset=".45" stop-color="#8a6a48" stop-opacity=".22"/>
+        <stop offset="1" stop-color="#141514" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="g-halo2" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#f0d3aa" stop-opacity=".55"/>
+        <stop offset=".6" stop-color="#C49A6C" stop-opacity=".12"/>
+        <stop offset="1" stop-color="#C49A6C" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="g-shaft" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#E8C79C" stop-opacity=".28"/>
+        <stop offset="1" stop-color="#E8C79C" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="g-rock" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#1b1d1b"/>
+        <stop offset="1" stop-color="#0d0e0d"/>
+      </linearGradient>
+      <linearGradient id="g-floor" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#191b18"/>
+        <stop offset="1" stop-color="#0c0d0c"/>
+      </linearGradient>
+      <radialGradient id="g-pool" cx="50%" cy="50%" r="50%">
+        <stop offset="0" stop-color="#C49A6C" stop-opacity=".42"/>
+        <stop offset="1" stop-color="#C49A6C" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="f-blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="34"/></filter>
+    </defs>
+
+    <rect width="1440" height="900" fill="#0d0f0d"/>
+
+    <!-- the far light of the cave mouth -->
+    <g filter="url(#f-blur)">
+      <circle cx="720" cy="420" r="470" fill="url(#g-halo)"/>
+      <circle cx="720" cy="430" r="250" fill="url(#g-halo2)"/>
+    </g>
+    <g opacity=".55">
+      <polygon points="650,60 790,60 1010,900 430,900" fill="url(#g-shaft)"/>
+      <polygon points="688,60 716,60 560,900 470,900" fill="url(#g-shaft)" opacity=".55"/>
+      <polygon points="742,60 772,60 960,900 860,900" fill="url(#g-shaft)" opacity=".45"/>
+    </g>
+
+    <!-- rock walls with an arched opening (evenodd mask) -->
+    <path fill-rule="evenodd" fill="url(#g-rock)"
+      d="M0 0H1440V900H0Z M400 900V470A320 320 0 0 1 1040 470V900Z"/>
+    <!-- light catching the inner rim of the arch -->
+    <path d="M400 900V470A320 320 0 0 1 1040 470V900" fill="none" stroke="#C49A6C" stroke-opacity=".22" stroke-width="2"/>
+    <!-- stalactites -->
+    <g fill="#111311">
+      <path d="M560 150 588 292 612 178 640 260 664 186 700 330 730 200 770 264 800 178 832 250 860 178Z" transform="translate(0 -150)"/>
+      <path d="M452 220 470 420 496 330 512 400Z" transform="translate(0 -200)" opacity=".85"/>
+      <path d="M930 240 952 438 976 336 996 408Z" transform="translate(0 -230)" opacity=".85"/>
+    </g>
+
+    <!-- distant hills and candle-warm pool of light on the floor -->
+    <path d="M400 900V800c70-34 130-30 190-8s120 10 190-18 170-22 260 12v114Z" fill="#171915"/>
+    <ellipse cx="720" cy="830" rx="360" ry="64" fill="url(#g-pool)"/>
+    <path d="M0 900V842c210-30 380 22 620 6s370-52 560-26c120 16 200 6 260-2v80Z" fill="url(#g-floor)"/>
+
+    <!-- old vines spilling in from the top corners of the opening -->
+    <g class="scene-vine">
+      <use href="#sprig" transform="translate(-30 40) rotate(24) scale(.78)"/>
+      <use href="#sprig" transform="translate(1470 52) rotate(156) scale(.76)"/>
+    </g>
+  </svg>
+
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="motes" id="motes" aria-hidden="true"></div>
+
+  <div class="wrap hero-inner">
+    <p class="eyebrow reveal">Est. in quiet · An online sanctuary</p>
+    <h1 id="hero-title" class="reveal reveal-1">The Digital <em>Poets</em> Society</h1>
+    <p class="hero-tagline reveal reveal-2">“A quiet cave for unhurried words.<br>People first, trends second, always.”</p>
+    <p class="hero-intro reveal reveal-3">A small, people-first room for writers, poets and thinkers — where a poem is a gift, silence is a valid reply, and no one is ever asked to perform.</p>
+    <div class="hero-actions reveal reveal-4">
+      <a class="btn-glow" href="#sanctuary"><span>Enter the Cave</span><svg aria-hidden="true" focusable="false"><use href="#ic-arrow"/></svg></a>
+      <a class="link-quiet" href="#spaces">Wander the rooms</a>
+    </div>
+  </div>
+
+  <a class="hero-scroll" href="#sanctuary" aria-label="Scroll down to the sanctuary">
+    <span>descend slowly</span><i aria-hidden="true"></i>
+  </a>
+</section>
+
+<!-- ══════════ 2 · Philosophy / The Sanctuary ══════════ -->
+<section class="sanctuary section" id="sanctuary" aria-labelledby="sanctuary-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">I · The Sanctuary</p>
+      <h2 id="sanctuary-title">A room that asks <em>nothing</em> of you</h2>
+      <p class="lede">Most of the internet is a stage. This is the opposite of a stage. The Digital Poets Society is a small, quiet cave for people who love words but are tired of the noise around them.</p>
+    </div>
+
+    <div class="sanctuary-body">
+      <aside class="slab reveal" aria-label="A note about belonging">
+        <div class="slab-inner">
+          <p class="slab-label">On belonging</p>
+          <blockquote>
+            <p>Belonging without having to perform belonging.</p>
+          </blockquote>
+          <p class="slab-note">No participation streaks. No “last seen” shame. No algorithm deciding whether your quiet week was worth mentioning. You are here because you are here — and that is enough.</p>
+          <svg class="slab-vine" viewBox="0 0 520 150" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+        </div>
+      </aside>
+
+      <div class="sanctuary-prose">
+        <p class="reveal">Picture a stone room lit by a single candle. You may bring a poem and lay it on the table. You may sit at the back and simply listen. You may tell us about your life, your exams, your long and unremarkable Tuesday — or you may say nothing at all.</p>
+        <p class="reveal reveal-1">There is no feed to keep up with here. Poems arrive when they are written, read slowly, and answered by people rather than metrics. A gently tended <em>hearth</em> for the work that matters, not a dashboard for the work that performs.</p>
+        <p class="reveal reveal-2">And when the world calls you away — a term of exams, a hard season, a life that needs all of you — go. The door is not locked behind you. Come back in a week, a month, a year. Nothing will have expired, and no one will ask where you have been.</p>
+        <ul class="tenets reveal reveal-3" aria-label="What we hold to">
+          <li><span class="tenet-mark" aria-hidden="true">i</span><span><strong>People before poems.</strong> The poet matters more than the polish. We ask how you are before we ask what you wrote.</span></li>
+          <li><span class="tenet-mark" aria-hidden="true">ii</span><span><strong>Silence is a welcome reply.</strong> Listening is a full form of participation. You never owe a comment, a like, or a comeback.</span></li>
+          <li><span class="tenet-mark" aria-hidden="true">iii</span><span><strong>Slow is the pace, not a limitation.</strong> Words here are written for rereading, not for scrolling past. Depth is the point.</span></li>
+          <li><span class="tenet-mark" aria-hidden="true">iv</span><span><strong>Leaving is allowed.</strong> Rest is not absence, and returning is always without guilt. This place keeps your seat warm.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 3 · The Spaces ══════════ -->
+<section class="spaces section" id="spaces" aria-labelledby="spaces-title">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">II · The Spaces</p>
+      <h2 id="spaces-title">Four rooms in <em>one</em> quiet house</h2>
+      <p class="lede">Nothing here is built to hold you longer than you wish to stay. Wander in, rest a while, move on.</p>
+    </div>
+
+    <div class="space-grid">
+      <article class="card reveal">
+        <div class="card-frame">
+          <svg class="card-vine" viewBox="0 0 520 150" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+          <p class="card-num" aria-hidden="true">01</p>
+          <svg class="card-icon" aria-hidden="true" focusable="false"><use href="#ic-quill"/></svg>
+          <h3 class="card-title">Poetry &amp; Shayari</h3>
+          <p class="card-sub">Verse in any language, any form</p>
+          <p class="card-text">A floor for the poem you have been carrying in your drafts. Ghazals and free verse, English and Hindi and Urdu, finished pieces and fragments that are still finding their shape. Post it plainly; it will be met by readers, not a ranking.</p>
+          <p class="card-foot">Bring: a poem, a line, a single word</p>
+        </div>
+      </article>
+
+      <article class="card reveal reveal-1">
+        <div class="card-frame">
+          <svg class="card-vine" viewBox="0 0 520 150" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+          <p class="card-num" aria-hidden="true">02</p>
+          <svg class="card-icon" aria-hidden="true" focusable="false"><use href="#ic-circles"/></svg>
+          <h3 class="card-title">Quiet Listening Circles</h3>
+          <p class="card-sub">Small gatherings, unhurried attention</p>
+          <p class="card-text">Tiny reading rooms where one voice is given time and everyone else simply listens. No panel, no mic, no audience count. A few kindred spirits, a single poem or a passage, and the spaciousness to let it settle before anyone speaks.</p>
+          <p class="card-foot">Bring: your attention, nothing else</p>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-frame">
+          <svg class="card-vine" viewBox="0 0 520 150" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+          <p class="card-num" aria-hidden="true">03</p>
+          <svg class="card-icon" aria-hidden="true" focusable="false"><use href="#ic-pages"/></svg>
+          <h3 class="card-title">Essays &amp; Reflections</h3>
+          <p class="card-sub">Longer thoughts, allowed to be long</p>
+          <p class="card-text">Room for the essay that would not fit a caption. Observations, letters you never sent, notes on grief or wonder or the books that changed you. Written with care, read in full, and answered with thought rather than a hurried reaction.</p>
+          <p class="card-foot">Bring: a thought you cannot put down</p>
+        </div>
+      </article>
+
+      <article class="card reveal reveal-1">
+        <div class="card-frame">
+          <svg class="card-vine" viewBox="0 0 520 150" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+          <p class="card-num" aria-hidden="true">04</p>
+          <svg class="card-icon" aria-hidden="true" focusable="false"><use href="#ic-folio"/></svg>
+          <h3 class="card-title">The Archive <span class="card-title-alt">/ Endless Folio</span></h3>
+          <p class="card-sub">Words kept, not buried</p>
+          <p class="card-text">Everything written here is gathered into a bound, searchable folio that does not vanish down a timeline. Future readers will find your line years from now. Your words are treated as letters to whoever comes next — kept with care, and never sold.</p>
+          <p class="card-foot">Bring: nothing, simply read what stays</p>
+        </div>
+      </article>
+    </div>
+
+    <p class="spaces-note reveal">No scores. No streaks. No leaderboard of louder voices. <span aria-hidden="true">✦</span> Only rooms, slowly filling with honest work.</p>
+  </div>
+</section>
+
+<!-- ══════════ 4 · Founder & Motive ══════════ -->
+<section class="founder section" id="founder" aria-labelledby="founder-title">
+  <div class="wrap">
+    <div class="founder-grid">
+
+      <div class="founder-portrait reveal" aria-hidden="true">
+        <div class="portrait-frame">
+          <svg viewBox="0 0 300 360" preserveAspectRatio="xMidYMid slice" focusable="false">
+            <defs>
+              <radialGradient id="g-pg" cx="50%" cy="42%" r="60%">
+                <stop offset="0" stop-color="#C49A6C" stop-opacity=".42"/>
+                <stop offset=".55" stop-color="#7c5f40" stop-opacity=".2"/>
+                <stop offset="1" stop-color="#141514" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="300" height="360" fill="#191b18"/>
+            <!-- arched alcove -->
+            <path d="M40 360V170a110 110 0 0 1 220 0v190Z" fill="#101210"/>
+            <path d="M40 360V170a110 110 0 0 1 220 0v190" fill="none" stroke="#C49A6C" stroke-opacity=".35" stroke-width="1.5"/>
+            <!-- figure: a seated reader wrapped in a shawl -->
+            <circle cx="150" cy="196" r="96" fill="url(#g-pg)"/>
+            <path d="M150 178c-19 0-30 15-30 34 0 15 4 24 4 24l-4 8c-2 5 1 9 6 9h48c5 0 8-4 6-9l-4-8s4-9 4-24c0-19-11-34-30-34Z" fill="#0d0f0d"/>
+            <path d="M118 220c10 10 26 14 32 14s22-4 32-14c-2 15-10 24-10 24h-44s-8-9-10-24Z" fill="#1f231f"/>
+            <path d="M60 360c6-70 40-104 90-104s84 34 90 104Z" fill="#0d0f0d"/>
+            <path d="M84 360c6-46 30-74 66-78 36 4 60 32 66 78" fill="none" stroke="#C49A6C" stroke-opacity=".28" stroke-width="1.4"/>
+            <!-- open book in the lap -->
+            <path d="M150 316c-14-8-30-9-42-6v28c14-3 30-2 42 6Z" fill="#EAE4D7"/>
+            <path d="M150 316c14-8 30-9 42-6v28c-14-3-30-2-42 6Z" fill="#d9d1bf"/>
+            <path d="M150 316v28" stroke="#8d8472" stroke-width="1.2"/>
+            <!-- hanging sprig over the arch -->
+            <use href="#sprig" transform="translate(-18 -18) rotate(20) scale(.56)" color="#4A5D46"/>
+            <use href="#sprig" transform="translate(318 6) rotate(160) scale(.5)" color="#3d4e3a"/>
+          </svg>
+          <span class="portrait-caption">a reader, somewhere quiet</span>
+        </div>
+      </div>
+
+      <div class="founder-copy">
+        <p class="eyebrow reveal">III · The Keepers of the Cave</p>
+        <h2 id="founder-title" class="reveal">Chahat Mishra &amp; <em>Ayush Pandey</em></h2>
+        <p class="founder-role reveal reveal-1">Founders &amp; resident listeners</p>
+        <p class="founder-bio reveal reveal-1">A quiet corner tended by two people holding space for honesty, tenderness, and unhurried human connection.</p>
+
+        <div class="motive reveal reveal-2">
+          <p class="motive-label">The motive</p>
+          <p>The Digital Poets Society was built as an antidote to noisy, trend-driven social media — a lasting, human-first home where words matter more than algorithms.</p>
+          <p>It began with a simple weariness: watching poems get buried under performance, and writers learn to write for a feed instead of for a reader. This place is the answer to that — slower, smaller, and built to still be here long after the noise has moved on.</p>
+        </div>
+
+        <p class="founder-sign reveal reveal-3">With humanity,<br><span class="sign-name">Ayush &amp; Chahat</span></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 5 · Invitation ══════════ -->
+<section class="invitation section" id="invitation" aria-labelledby="invitation-title">
+  <div class="wrap">
+    <div class="invite-slab reveal">
+      <div class="invite-frame">
+        <svg class="invite-vine invite-vine-tl" viewBox="0 0 520 150" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+        <svg class="invite-vine invite-vine-br" viewBox="0 0 520 150" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+
+        <p class="eyebrow">IV · Invitation</p>
+        <h2 id="invitation-title">If this sounds like <em>your</em> kind of quiet</h2>
+        <p class="invite-text">You are warmly invited to stay close. There is no gate, no audition, no fee. Leave a note below and we will write back when there is something worth sending — a new poem, a gathering, a quiet word. Or simply reach out and say hello; that is welcome too.</p>
+
+        <form class="invite-form" id="inviteForm" novalidate>
+          <div class="field">
+            <label for="invName">Your name <span>(a name, a pen name, a nickname — anything)</span></label>
+            <input id="invName" name="name" type="text" autocomplete="name" placeholder="How shall we call you?" maxlength="80" required>
+          </div>
+          <div class="field">
+            <label for="invEmail">Where to write <span>(your email)</span></label>
+            <input id="invEmail" name="email" type="email" autocomplete="email" placeholder="you@quiet.place" maxlength="120" required>
+          </div>
+          <div class="field">
+            <label for="invNote">A line, if you wish <span>(optional)</span></label>
+            <textarea id="invNote" name="note" rows="3" maxlength="600" placeholder="A poem, a hello, a thought you have been carrying…"></textarea>
+          </div>
+          <div class="form-foot">
+            <button class="btn-glow btn-compact" type="submit"><span>Leave a candle lit</span></button>
+            <p class="form-small">Used only to write to you. No lists sold, no noise, and a single word unsubscribes you — no guilt.</p>
+          </div>
+        </form>
+
+        <div class="form-done" id="inviteDone" hidden role="status" aria-live="polite">
+          <svg class="done-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#ic-arch"/></svg>
+          <p class="done-title">Your candle is lit.</p>
+          <p class="done-text">Thank you — the note is kept safely on our side of the cave. We will write only when there is something worth your time. Until then, the door stays open.</p>
+        </div>
+
+        <p class="invite-direct">Rather write directly? <a href="mailto:cipher.in.grey@gmail.com">cipher.in.grey@gmail.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════ Footer ══════════ -->
+<footer class="site-footer" aria-label="Footer">
+  <div class="footer-vine" aria-hidden="true">
+    <svg viewBox="0 0 520 150" focusable="false"><use href="#sprig"/></svg>
+    <svg viewBox="0 0 520 150" focusable="false"><use href="#sprig"/></svg>
+  </div>
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <svg class="brand-mark" aria-hidden="true" focusable="false"><use href="#ic-arch"/></svg>
+      <p class="footer-name">The Digital Poets Society</p>
+      <p class="footer-tag">A quiet cave for unhurried words. People first, trends second, always.</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer">
+      <p class="footer-head">Wander</p>
+      <a href="#sanctuary">The Sanctuary</a>
+      <a href="#spaces">The Spaces</a>
+      <a href="#founder">The Keepers</a>
+      <a href="#invitation">Invitation</a>
+    </nav>
+
+    <nav class="footer-nav" aria-label="Rooms">
+      <p class="footer-head">Rooms</p>
+      <a href="#spaces">Poetry &amp; Shayari</a>
+      <a href="#spaces">Quiet Listening Circles</a>
+      <a href="#spaces">Essays &amp; Reflections</a>
+      <a href="#spaces">The Archive</a>
+    </nav>
+  </div>
+  <div class="wrap footer-base">
+    <p>© <span id="year">2026</span> The Digital Poets Society · Kept by Chahat &amp; Ayush</p>
+    <p class="footer-verse">“Say it quietly. It will still be heard.”</p>
+  </div>
+</footer>
+
+<a class="back-top" href="#top" id="backTop" aria-label="Back to the top">
+  <svg aria-hidden="true" focusable="false"><use href="#ic-arrow"/></svg>
+</a>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
