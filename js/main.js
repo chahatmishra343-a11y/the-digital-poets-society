@@ -2,7 +2,7 @@
    The Digital Poets Society — gentle interactions
    1. Header state · 2. Mobile nav · 3. Scroll reveal
    4. Floating motes · 5. Candle progress · 6. Active nav link
-   7. Back to top · 8. Invitation form → tables/invitations
+   7. Back to top · 8. Invitation form → Web3Forms
    ═══════════════════════════════════════════════════════════════ */
 (function () {
   'use strict';
@@ -192,20 +192,26 @@
       if (label) label.textContent = 'Lighting the candle…';
 
       var payload = {
-        id: 'inv_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 10),
+        access_key: 'aee89f35-0cb2-41e5-bf93-7cf22548e576',
+        subject: 'A new candle lit — The Digital Poets Society',
+        from_name: 'The Digital Poets Society',
         name: $('#invName').value.trim().slice(0, 80),
         email: $('#invEmail').value.trim().slice(0, 120),
-        note: ($('#invNote') ? $('#invNote').value.trim().slice(0, 600) : '')
+        message: ($('#invNote') ? $('#invNote').value.trim().slice(0, 600) : '') || '(No note left — just a candle lit.)'
       };
 
-      fetch('tables/invitations', {
+      fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
         body: JSON.stringify(payload)
       }).then(function (response) {
         if (!response.ok) throw new Error('Request failed: ' + response.status);
         return response.json();
-      }).then(function () {
+      }).then(function (data) {
+        if (!data.success) throw new Error(data.message || 'Submission failed');
         form.hidden = true;
         if (done) {
           done.hidden = false;
