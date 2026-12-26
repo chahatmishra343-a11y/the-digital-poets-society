@@ -14,7 +14,7 @@ Single static page, `index.html`:
 | 1 | Hero | — | Title, tagline, soft amber **Enter the Cave** CTA (scrolls to Philosophy), slow cave-mouth animation, floating light motes |
 | 2 | Philosophy · The Sanctuary | `#sanctuary` | Stone slab quote *"Belonging without having to perform belonging"*, prose on sharing / listening / leaving and returning without guilt, four tenets (i–iv) |
 | 3 | The Spaces | `#spaces` | Four stone-framed cards: Poetry & Shayari · Quiet Listening Circles · Essays & Reflections · The Archive / Endless Folio |
-| 4 | Founders & Motive | `#founder` | Chahat Mishra & Ayush Pandey — Founders & resident listeners; illustrated seated-reader portrait; "The motive" note |
+| 4 | Founders & Motive | `#founder` | Chahat Mishra &  Ayush Anand — Founders & resident listeners; illustrated seated-reader portrait; "The motive" note |
 | 5 | Invitation | `#invitation` | Warm invite, candle-lighting form (name, email, optional line), direct email link (`cipher.in.grey@gmail.com`) |
 | — | Footer | — | Vine-accented top border, tagline, "Wander" / "Rooms" link columns, closing verse (`Kept by Chahat & Ayush`) |
 
